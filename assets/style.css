@@ -150,3 +150,8 @@ details p, details ul { margin-top: 10px; color: var(--ink-2); }
 .pill.primary:hover { filter: brightness(1.08); }
 .pill.big { font-size: 17px; padding: 12px 24px; }
 .prose ol { padding-left: 1.3em; }
+
+.shots { display: grid; gap: 40px; padding-bottom: 64px; max-width: 1000px; }
+.shot { margin: 0; }
+.shot img { width: 100%; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); }
+.shot figcaption { margin-top: 12px; color: var(--ink-2); font-size: 15px; text-align: center; }
